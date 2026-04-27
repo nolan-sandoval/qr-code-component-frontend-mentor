@@ -1,7 +1,7 @@
 :root {
     --Blanco: hsl(0, 0%, 100%);
     --Gris-claro: hsl(212, 45%, 89%);
-    --Azul-grisáceo: hsl(220, 15%, 55%);
+    --Azul: hsl(219, 51%, 59%);
     --Azul-oscuro: hsl(218, 44%, 22%);
     --font-size-global: 15px
 }
@@ -58,5 +58,5 @@ body {
     padding-inline: 1.5rem;
     font-size: 1.1rem;
     font-weight: 400;
-    color: var(--Azul-grisáceo)
+    color: var(--Azul)
 }
