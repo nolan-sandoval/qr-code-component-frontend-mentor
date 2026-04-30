@@ -1,6 +1,6 @@
 :root {
     --Blanco: hsl(0, 0%, 100%);
-    --Gris-claro: hsl(212, 45%, 89%);
+    --Verde-claro: hsl(123, 64%, 89%);
     --Azul-grisáceo: hsl(220, 15%, 55%);
     --Azul-oscuro: hsl(218, 44%, 22%);
     --font-size-global: 15px
@@ -14,7 +14,7 @@
 
 body {
     min-height: 100vh;
-    background-color: var(--Gris-claro);
+    background-color: var(--Verde-claro);
     font-size: var(--font-size-global);
     font-family: 'Outfit', sans-serif;
     display: flex;
